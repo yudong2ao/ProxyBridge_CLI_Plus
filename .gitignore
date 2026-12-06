@@ -1,5 +1,8 @@
-# 压缩包文件
+# 压缩包与临时运行文件
 *.zip
+*.bak
+logs/
+nssm.exe
 
 # contexts 文件夹
 contexts/
