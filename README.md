@@ -20,7 +20,6 @@ ProxyBridge/
 ├── ProfileMake.html       # 网页版配置文件生成器 (可视化编辑)
 ├── 安装为系统服务.ps1     # 推荐：注册为 Windows 后台系统服务 (基于 NSSM)
 ├── 卸载系统服务.ps1       # 卸载系统服务脚本
-├── 一键配置自启.bat       # 旧版计划任务自启脚本 (已由系统服务方案替代)
 ├── Default.pbprofile      # 默认配置文件
 ├── ProxyBridge_CLI.exe    # 核心运行程序
 ├── ProxyBridgeCore.dll   # 核心动态链接库
